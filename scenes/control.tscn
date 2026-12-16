@@ -1,0 +1,102 @@
+[gd_scene format=4 uid="uid://2lj0ttw06y52"]
+
+[ext_resource type="Texture2D" uid="uid://cb0bukkbr3xbl" path="res://icon.svg" id="1_lpubu"]
+[ext_resource type="Script" uid="uid://bof13b8too7fo" path="res://scripts/control.gd" id="1_lt2xq"]
+[ext_resource type="Texture2D" uid="uid://cgapvhgpljb4g" path="res://assets/sky1 (1).png" id="2_lt2xq"]
+[ext_resource type="Texture2D" uid="uid://dpuls2oakt83m" path="res://assets/top1.png" id="3_1p5nq"]
+[ext_resource type="Texture2D" uid="uid://cal572h1o6u0m" path="res://assets/floorr1.png" id="4_hob4j"]
+[ext_resource type="FontFile" uid="uid://bpft0tfdbjkqu" path="res://assets/XTypewriter-Regular.ttf" id="5_01bab"]
+[ext_resource type="Texture2D" uid="uid://b43ppf16gjral" path="res://assets/santa1.png" id="6_exs80"]
+[ext_resource type="AudioStream" uid="uid://ditsqhe01x03r" path="res://assets/85209__milton__mini-christmas-song.mp3" id="8_1p5nq"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kql7n"]
+texture = ExtResource("1_lpubu")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tac8f"]
+texture = ExtResource("2_lt2xq")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vb5ih"]
+texture = ExtResource("3_1p5nq")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6pn8l"]
+texture = ExtResource("4_hob4j")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0jf8d"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_kql7n")
+sources/1 = SubResource("TileSetAtlasSource_tac8f")
+sources/2 = SubResource("TileSetAtlasSource_vb5ih")
+sources/3 = SubResource("TileSetAtlasSource_6pn8l")
+
+[sub_resource type="LabelSettings" id="LabelSettings_apcft"]
+font = ExtResource("5_01bab")
+font_size = 80
+font_color = Color(0.25882354, 0.627451, 0.3882353, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pn8f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tfhda"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_usxgj"]
+
+[node name="Control" type="Control" unique_id=698021323]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lt2xq")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1324193840]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAAAAAEAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAAUAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAcAAQAAAAAAAAAAAAgAAQAAAAAAAAAAAAkAAwAAAAAAAAABAAAAAgAAAAAAAAABAAEAAQAAAAAAAAABAAIAAQAAAAAAAAABAAMAAQAAAAAAAAABAAQAAQAAAAAAAAABAAUAAQAAAAAAAAABAAYAAQAAAAAAAAABAAcAAQAAAAAAAAABAAgAAQAAAAAAAAABAAkAAwAAAAAAAAACAAAAAgAAAAAAAAACAAEAAQAAAAAAAAACAAIAAQAAAAAAAAACAAMAAQAAAAAAAAACAAQAAQAAAAAAAAACAAUAAQAAAAAAAAACAAYAAQAAAAAAAAACAAcAAQAAAAAAAAACAAgAAQAAAAAAAAACAAkAAwAAAAAAAAADAAAAAgAAAAAAAAADAAEAAQAAAAAAAAADAAIAAQAAAAAAAAADAAMAAQAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAQAAAAAAAAAEAAUAAQAAAAAAAAAEAAYAAQAAAAAAAAAEAAcAAQAAAAAAAAAEAAgAAQAAAAAAAAAEAAkAAwAAAAAAAAADAAkAAwAAAAAAAAADAAgAAQAAAAAAAAADAAcAAQAAAAAAAAADAAYAAQAAAAAAAAADAAUAAQAAAAAAAAAEAAMAAQAAAAAAAAAEAAIAAQAAAAAAAAAEAAEAAQAAAAAAAAAEAAAAAgAAAAAAAAAFAAAAAgAAAAAAAAAFAAEAAQAAAAAAAAAFAAIAAQAAAAAAAAAFAAMAAQAAAAAAAAAFAAQAAQAAAAAAAAAFAAUAAQAAAAAAAAAFAAYAAQAAAAAAAAAFAAcAAQAAAAAAAAAFAAgAAQAAAAAAAAAFAAkAAwAAAAAAAAAGAAkAAwAAAAAAAAAGAAgAAQAAAAAAAAAGAAcAAQAAAAAAAAAGAAYAAQAAAAAAAAAGAAUAAQAAAAAAAAAGAAQAAQAAAAAAAAAGAAMAAQAAAAAAAAAGAAIAAQAAAAAAAAAGAAEAAQAAAAAAAAAGAAAAAgAAAAAAAAAHAAAAAgAAAAAAAAAHAAEAAQAAAAAAAAAHAAIAAQAAAAAAAAAHAAMAAQAAAAAAAAAHAAQAAQAAAAAAAAAHAAUAAQAAAAAAAAAHAAYAAQAAAAAAAAAHAAcAAQAAAAAAAAAHAAgAAQAAAAAAAAAHAAkAAwAAAAAAAAAIAAkAAwAAAAAAAAAIAAgAAQAAAAAAAAAIAAcAAQAAAAAAAAAIAAYAAQAAAAAAAAAIAAUAAQAAAAAAAAAIAAQAAQAAAAAAAAAIAAMAAQAAAAAAAAAIAAIAAQAAAAAAAAAIAAEAAQAAAAAAAAAIAAAAAgAAAAAAAAAJAAAAAgAAAAAAAAAJAAEAAQAAAAAAAAAJAAIAAQAAAAAAAAAJAAMAAQAAAAAAAAAKAAMAAQAAAAAAAAAKAAQAAQAAAAAAAAAKAAUAAQAAAAAAAAAJAAUAAQAAAAAAAAAJAAYAAQAAAAAAAAAJAAcAAQAAAAAAAAAJAAgAAQAAAAAAAAAJAAkAAwAAAAAAAAAJAAQAAQAAAAAAAAAKAAkAAwAAAAAAAAAKAAgAAQAAAAAAAAAKAAcAAQAAAAAAAAAKAAYAAQAAAAAAAAAKAAAAAgAAAAAAAAAKAAEAAQAAAAAAAAAKAAIAAQAAAAAAAAALAAAAAgAAAAAAAAAMAAAAAgAAAAAAAAAMAAEAAQAAAAAAAAAMAAIAAQAAAAAAAAAMAAMAAQAAAAAAAAAMAAQAAQAAAAAAAAAMAAUAAQAAAAAAAAAMAAYAAQAAAAAAAAAMAAcAAQAAAAAAAAAMAAgAAQAAAAAAAAAMAAkAAwAAAAAAAAALAAkAAwAAAAAAAAALAAgAAQAAAAAAAAALAAcAAQAAAAAAAAALAAYAAQAAAAAAAAALAAUAAQAAAAAAAAALAAQAAQAAAAAAAAALAAMAAQAAAAAAAAALAAIAAQAAAAAAAAALAAEAAQAAAAAAAAANAAAAAgAAAAAAAAANAAEAAQAAAAAAAAAOAAEAAQAAAAAAAAAOAAAAAgAAAAAAAAAPAAAAAgAAAAAAAAAQAAAAAgAAAAAAAAARAAAAAgAAAAAAAAARAAEAAQAAAAAAAAARAAIAAQAAAAAAAAARAAMAAQAAAAAAAAARAAQAAQAAAAAAAAARAAUAAQAAAAAAAAARAAYAAQAAAAAAAAARAAcAAQAAAAAAAAARAAgAAQAAAAAAAAARAAkAAwAAAAAAAAAQAAkAAwAAAAAAAAAPAAkAAwAAAAAAAAAOAAkAAwAAAAAAAAANAAkAAwAAAAAAAAANAAgAAQAAAAAAAAANAAcAAQAAAAAAAAANAAYAAQAAAAAAAAANAAUAAQAAAAAAAAANAAIAAQAAAAAAAAAOAAIAAQAAAAAAAAAOAAMAAQAAAAAAAAANAAQAAQAAAAAAAAANAAMAAQAAAAAAAAAPAAIAAQAAAAAAAAAPAAEAAQAAAAAAAAAPAAMAAQAAAAAAAAAPAAQAAQAAAAAAAAAPAAUAAQAAAAAAAAAOAAYAAQAAAAAAAAAOAAcAAQAAAAAAAAAOAAgAAQAAAAAAAAAOAAUAAQAAAAAAAAAQAAMAAQAAAAAAAAAQAAIAAQAAAAAAAAAOAAQAAQAAAAAAAAAPAAYAAQAAAAAAAAAPAAcAAQAAAAAAAAAPAAgAAQAAAAAAAAAQAAcAAQAAAAAAAAAQAAYAAQAAAAAAAAAQAAUAAQAAAAAAAAAQAAQAAQAAAAAAAAAQAAEAAQAAAAAAAAAQAAgAAQAAAAAAAAAdAAAAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_0jf8d")
+
+[node name="Label" type="Label" parent="." unique_id=1776962439]
+layout_mode = 0
+offset_left = 262.0
+offset_top = 97.0
+offset_right = 824.0
+offset_bottom = 265.0
+text = "Falppy Santa"
+label_settings = SubResource("LabelSettings_apcft")
+
+[node name="Button" type="Button" parent="." unique_id=579882511]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 259.0
+offset_right = 736.0
+offset_bottom = 359.0
+theme_override_colors/font_color = Color(0.8037351, 0.3238525, 0.2953027, 1)
+theme_override_colors/font_pressed_color = Color(0.66249114, 0.3666752, 0.33566287, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.8229147, 0.57338786, 0.41663182, 1)
+theme_override_fonts/font = ExtResource("5_01bab")
+theme_override_font_sizes/font_size = 55
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2pn8f")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_tfhda")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_usxgj")
+text = "Play"
+
+[node name="Santa1" type="Sprite2D" parent="." unique_id=1721003347]
+texture_filter = 1
+position = Vector2(210, 197)
+rotation = -0.37350047
+scale = Vector2(2.24, 2.24)
+texture = ExtResource("6_exs80")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1461394511]
+stream = ExtResource("8_1p5nq")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://wpu2y5ue1xic"]
+
+[ext_resource type="Script" uid="uid://bxxs1pm4htai" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://b43ppf16gjral" path="res://assets/santa1.png" id="2_g2els"]
+[ext_resource type="AudioStream" uid="uid://cfjbdjo4fopic" path="res://assets/709045__funnyvoices__jump-eu-fx.wav" id="3_qhqgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(63.5, 104.5)
+
+[node name="Player" type="CharacterBody2D" unique_id=1646737672]
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=362250384]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("2_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1557221547]
+position = Vector2(1.75, 0.25)
+shape = SubResource("RectangleShape2D_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=853633220]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
+
+[node name="jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=812562993]
+stream = ExtResource("3_qhqgy")
